@@ -42,6 +42,8 @@ INSTALLED_APPS = [
     'core',
     'taller',
     'vetcar',
+    'catalogo',  # Semana 13: tienda en línea (cafetería) - productos y categorías
+    'pedidos',   # Semana 13: tienda en línea (cafetería) - pedidos y detalle
 ]
 
 MIDDLEWARE = [
