@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:8084/api/pedidos/1
+method: GET
+order: 2000

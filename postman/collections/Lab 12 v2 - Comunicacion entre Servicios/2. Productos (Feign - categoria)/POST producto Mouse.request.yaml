@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:8083/api/productos
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "nombre": "Mouse Logitech M185",
+      "precio": 89.9,
+      "stock": 50,
+      "categoriaId": 2
+    }
+order: 2000

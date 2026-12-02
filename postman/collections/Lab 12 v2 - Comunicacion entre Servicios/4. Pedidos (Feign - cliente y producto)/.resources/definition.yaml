@@ -1,0 +1,3 @@
+$kind: collection
+name: 4. Pedidos (Feign -> cliente y producto)
+order: 4000

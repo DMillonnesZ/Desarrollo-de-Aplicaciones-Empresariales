@@ -1,0 +1,14 @@
+$kind: http-request
+url: ""
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "cantidad": 1,
+      "clienteId": 99,
+      "productoId": 1
+    }
+order: 7000

@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:8083/api/productos
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "nombre": "Laptop Lenovo ThinkPad",
+      "precio": 3500.0,
+      "stock": 15,
+      "categoriaId": 1
+    }
+order: 1000

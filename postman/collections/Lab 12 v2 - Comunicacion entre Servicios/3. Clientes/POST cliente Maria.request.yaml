@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://localhost:8081/api/clientes
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "nombre": "María",
+      "apellidos": "Ramírez Torres",
+      "direccion": "Calle Los Olivos 456",
+      "telefono": "912345678",
+      "nroDni": "87654321",
+      "estado": "ACTIVO"
+    }
+order: 2000

@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:8083/api/productos
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "nombre": "Prueba",
+      "precio": 10,
+      "stock": 1,
+      "categoriaId": 99
+    }
+order: 5000

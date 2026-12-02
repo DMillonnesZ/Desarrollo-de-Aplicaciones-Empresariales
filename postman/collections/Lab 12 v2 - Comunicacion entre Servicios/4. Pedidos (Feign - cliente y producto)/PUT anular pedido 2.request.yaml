@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:8084/api/pedidos/2/anular
+method: PUT
+order: 5000

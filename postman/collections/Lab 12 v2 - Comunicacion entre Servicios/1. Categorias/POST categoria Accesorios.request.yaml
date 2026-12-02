@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:8082/api/categorias
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "nombre": "Accesorios",
+      "estado": "ACTIVO"
+    }
+order: 2000

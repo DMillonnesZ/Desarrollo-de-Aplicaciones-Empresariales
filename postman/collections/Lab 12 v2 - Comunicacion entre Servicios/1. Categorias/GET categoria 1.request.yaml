@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:8082/api/categorias/1
+method: GET
+order: 4000

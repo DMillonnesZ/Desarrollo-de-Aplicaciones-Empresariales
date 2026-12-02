@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://localhost:8081/api/clientes/1
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "nombre": "Juan Carlos",
+      "apellidos": "Pérez Gómez",
+      "direccion": "Av. Javier Prado 123, Lima",
+      "telefono": "987654321",
+      "nroDni": "12345678",
+      "estado": "ACTIVO"
+    }
+order: 5000

@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://localhost:8084/api/pedidos
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "cantidad": 2,
+      "clienteId": 1,
+      "productoId": 1
+    }
+order: 1000
